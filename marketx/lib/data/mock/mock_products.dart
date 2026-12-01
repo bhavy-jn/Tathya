@@ -1,0 +1,166 @@
+import '../models/product_model.dart';
+
+class MockProducts {
+  MockProducts._();
+
+  static const List<Product> sampleCatalog = [
+    Product(
+      id: 'prod_earbuds_01',
+      name: 'AcousticBeat AirPro TWS',
+      brand: 'AcousticBeat',
+      price: '₹2,499',
+      category: 'Audio / Consumer Tech',
+      imageUrl: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400',
+      specs: {
+        'Battery Life': 'Advertised 40 Hours (Case + Buds)',
+        'Noise Cancellation': 'Active Noise Cancellation (ANC 28dB)',
+        'Driver Size': '10mm Dynamic Drivers',
+        'Bluetooth Version': 'v5.3 Low Latency',
+        'Water Resistance': 'IPX5 Sweat Resistance',
+      },
+      rating: 4.2,
+      reviewCount: 3840,
+      shortDescription:
+          'Popular budget TWS earbuds advertised with 40-hour playback, quad-mic environmental noise cancellation, and deep bass mode.',
+      modelNumber: 'AB-TWS-900',
+    ),
+    Product(
+      id: 'prod_earbuds_02',
+      name: 'SoundPulse Wave 3 Pro',
+      brand: 'SoundPulse',
+      price: '₹2,799',
+      category: 'Audio / Consumer Tech',
+      imageUrl: 'https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=400',
+      specs: {
+        'Battery Life': '32 Hours Real-world Verified',
+        'Noise Cancellation': 'Hybrid ANC 35dB',
+        'Driver Size': '12mm Titanium Drivers',
+        'Bluetooth Version': 'v5.3 HD Audio',
+        'Water Resistance': 'IPX7 Waterproof',
+      },
+      rating: 4.6,
+      reviewCount: 5120,
+      shortDescription:
+          'High-integrity alternative with verified battery performance, titanium acoustic drivers, and genuine IPX7 waterproof rating.',
+      modelNumber: 'SP-W3P-X',
+    ),
+    Product(
+      id: 'prod_laptop_01',
+      name: 'Vortex G15 Gaming Laptop',
+      brand: 'VortexTech',
+      price: '₹58,990',
+      category: 'Computers & Hardware',
+      imageUrl: 'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400',
+      specs: {
+        'Processor': 'Intel Core i5-12500H',
+        'Graphics': 'NVIDIA RTX 3050 (75W TGP)',
+        'Display': '15.6" FHD 144Hz 100% sRGB Claimed',
+        'RAM & Storage': '16GB DDR5 / 512GB NVMe SSD',
+        'Battery & Power': '57Wh / 180W Adapter',
+      },
+      rating: 4.0,
+      reviewCount: 1420,
+      shortDescription:
+          'Entry-level gaming laptop with high advertised GPU wattage and high refresh rate display.',
+      modelNumber: 'VX-G15-2026',
+    ),
+    Product(
+      id: 'prod_smartwatch_01',
+      name: 'PulseFit Ultra Smartwatch',
+      brand: 'PulseFit',
+      price: '₹1,999',
+      category: 'Wearable Tech',
+      imageUrl: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400',
+      specs: {
+        'Display': '1.96" AMOLED Always-On',
+        'Battery': 'Advertised 10 Days Battery',
+        'Sensors': 'Continuous SpO2 & Medical Heart Rate Claim',
+        'GPS': 'Built-in Dual-band GPS Claimed',
+        'Build': 'Zinc Alloy Metallic Frame',
+      },
+      rating: 3.8,
+      reviewCount: 8900,
+      shortDescription:
+          'Sub-₹2,000 smartwatch with premium metal casing and high health monitoring claims.',
+      modelNumber: 'PF-ULTRA-S',
+    ),
+    Product(
+      id: 'prod_speaker_01',
+      name: 'SoundWave Blast 30W',
+      brand: 'SoundWave',
+      price: '₹3,299',
+      category: 'Personal Audio',
+      imageUrl: 'https://images.unsplash.com/photo-1545454675-3531b543be5d?w=400',
+      specs: {
+        'Output Power': '30W Peak Output Claimed',
+        'Playtime': '24 Hours Playback',
+        'Ingress Rating': 'IPX7 Submersible Waterproof',
+        'Connectivity': 'Bluetooth 5.2 + TWS Pairing',
+      },
+      rating: 4.3,
+      reviewCount: 2310,
+      shortDescription:
+          'Portable Bluetooth speaker advertised with 30W peak output and rugged waterproof housing.',
+      modelNumber: 'SW-BLAST-30',
+    ),
+    Product(
+      id: 'prod_laptop_02',
+      name: 'Nitro-X 15 (Ryzen 7 Edition)',
+      brand: 'NitroCore',
+      price: '₹62,490',
+      category: 'Computers & Hardware',
+      imageUrl: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400',
+      specs: {
+        'Processor': 'AMD Ryzen 7 7735HS',
+        'Graphics': 'NVIDIA RTX 3050 (95W TGP Verified)',
+        'Display': '15.6" FHD 144Hz 99% sRGB Measured',
+        'RAM & Storage': '16GB DDR5 / 512GB Gen4 NVMe',
+        'Battery & Power': '60Wh + 100W USB-C PD Support',
+      },
+      rating: 4.6,
+      reviewCount: 1980,
+      shortDescription:
+          'Creator-grade budget gaming laptop with verified 99% sRGB panel, sustained 95W GPU thermals, and USB-C PD charging.',
+      modelNumber: 'NX-15-R7',
+    ),
+    Product(
+      id: 'prod_smartwatch_02',
+      name: 'Chronos Active S2',
+      brand: 'ChronosWear',
+      price: '₹2,699',
+      category: 'Wearable Tech',
+      imageUrl: 'https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=400',
+      specs: {
+        'Display': '1.43" AMOLED 60Hz (650 nits)',
+        'Battery': '7 Days Real-world Verified',
+        'Sensors': '5-LED Optical HR + Continuous SpO2 Mode',
+        'GPS': 'Standalone Multi-GNSS Chip',
+        'Build': '5ATM Swim-Proof Aluminum Case',
+      },
+      rating: 4.5,
+      reviewCount: 4120,
+      shortDescription:
+          'Fitness-focused smartwatch with standalone multi-GNSS tracking, 5ATM waterproofing, and verified 7-day endurance.',
+      modelNumber: 'CA-S2-GNSS',
+    ),
+    Product(
+      id: 'prod_speaker_02',
+      name: 'AudioCore Boom 25 RMS',
+      brand: 'AudioCore',
+      price: '₹3,699',
+      category: 'Personal Audio',
+      imageUrl: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400',
+      specs: {
+        'Output Power': '25W Continuous RMS Verified',
+        'Playtime': '18 Hours at 70% Volume',
+        'Ingress Rating': 'IP67 Dust & Submersible Waterproof',
+        'Connectivity': 'Bluetooth 5.3 + Onboard Hardware EQ',
+      },
+      rating: 4.6,
+      reviewCount: 2890,
+      shortDescription:
+          'True 25W RMS portable speaker with dual passive radiators, hardware EQ memory, and certified IP67 sealing.',
+      modelNumber: 'AC-BOOM-25',
+    ),
+  ];
+}
