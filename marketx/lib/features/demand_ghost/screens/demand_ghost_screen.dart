@@ -8,6 +8,10 @@ import '../../../app/theme/app_typography.dart';
 import '../../../core/utils/responsive_layout.dart';
 import '../../../core/widgets/app_button.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/kpi_summary_card.dart';
+import '../widgets/problem_intensity_heatmap.dart';
+import '../widgets/category_distribution_chart.dart';
+import '../widgets/opportunity_confidence_widget.dart';
 
 class DemandGhostScreen extends ConsumerStatefulWidget {
   const DemandGhostScreen({super.key});
@@ -505,6 +509,18 @@ class _DemandGhostScreenState extends ConsumerState<DemandGhostScreen> {
                   ).animate().fadeIn(delay: (index * 100).ms, duration: 350.ms),
                 );
               }),
+
+              const SizedBox(height: 24),
+
+              // Problem Intensity Heatmap & Category Distribution Visualization
+              ProblemIntensityHeatmap(analysis: analysis),
+              const SizedBox(height: 24),
+              CategoryDistributionChart(analysis: analysis),
+
+              const SizedBox(height: 24),
+
+              // Opportunity Potential Level & Signal Volume Visualization
+              OpportunityConfidenceWidget(opportunities: analysis.opportunities),
 
               const SizedBox(height: 36),
 
